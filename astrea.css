@@ -854,6 +854,42 @@ footer {
     background: var(--accent);
 }
 
+/* FIX CAVE AND MOUND IMAGE SIZES */
+
+.cave-grid img {
+    width: 100% !important;
+    height: 142px !important;
+    object-fit: cover !important;
+}
+
+.mound-grid img {
+    width: 100% !important;
+    max-width: 147px !important;
+    height: 90px !important;
+    object-fit: cover !important;
+}
+
+/* UNSORTED, NESTING AND PRIDE OVERVIEW */
+
+.cave-grid:has(a[href*="unsorted"]) img,
+.cave-grid:has(a[href*="nesting"]) img,
+.cave-grid:has(a[href*="pride"]) img {
+    height: 65px !important;
+}
+
+/* DYNASTY BANNER SIZES */
+
+.dynastycollection .dynastylist img,
+.dynastylist img {
+    width: 100% !important;
+    max-width: 270px !important;
+    height: 56px !important;
+    min-height: 0 !important;
+    max-height: 56px !important;
+    aspect-ratio: auto !important;
+    object-fit: cover !important;
+    content: url("stars.png") !important;
+}
 
 /* ==========================================
    END OF ASTRAEA THEME
