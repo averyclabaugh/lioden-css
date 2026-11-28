@@ -23,21 +23,22 @@
 /* PAGE BACKGROUND */
 
 body {
-    background-color: var(--bg) !important;
+    background-color: #101728 !important;
     background-image:
-        radial-gradient(circle, #b9cff580 1px, transparent 1.5px),
-        radial-gradient(circle, #dce5f550 0.5px, transparent 1px),
-        radial-gradient(circle, #b9cff540 0.8px, transparent 1.5px) !important;
+        radial-gradient(circle, #dce5f5 1.2px, transparent 2px),
+        radial-gradient(circle, #b9cff5b0 0.8px, transparent 1.5px),
+        radial-gradient(circle, #b9cff580 1.5px, transparent 2.5px) !important;
     background-size:
-        137px 173px,
-        89px 113px,
-        211px 157px;
+        97px 113px,
+        53px 79px,
+        193px 157px !important;
     background-position:
         0 0,
         23px 47px,
-        67px 19px;
+        67px 19px !important;
+    background-repeat: repeat !important;
     background-attachment: fixed;
-    color: var(--text) !important;
+    color: #dce5f5 !important;
     font-family: 'Playfair Display', Georgia, serif !important;
 }
 
@@ -365,6 +366,34 @@ hr {
 
 ::-webkit-scrollbar-thumb:hover {
     background: var(--accent);
+}
+
+/* DYNASTY, SHOWCASE AND ACHIEVEMENT BOXES */
+
+.feature,
+.feature:hover {
+    background: #192439 !important;
+    color: #b9cff5 !important;
+    border: 1px solid #3b4c68 !important;
+    border-radius: 8px;
+}
+
+/* ADDITIONAL BUTTONS */
+
+.btn,
+.btn-success,
+.btn-info,
+.btn-warning,
+.btn-danger {
+    background: #192439 !important;
+    color: #b9cff5 !important;
+    border: 1px solid #3b4c68 !important;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background: #b9cff5 !important;
+    color: #101728 !important;
 }
 
 /* END OF THEME */
