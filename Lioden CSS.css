@@ -1,0 +1,370 @@
+
+/* ===================================
+   ASTRAEA — CELESTIAL DEN THEME
+   =================================== */
+
+/* FONT IMPORT */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+
+/* COLOR PALETTE */
+
+:root {
+    --bg: #101728;
+    --panel: #26334b;
+    --header: #192439;
+    --accent: #b9cff5;
+    --text: #dce5f5;
+    --border: #3b4c68;
+}
+
+
+/* PAGE BACKGROUND */
+
+body {
+    background-color: var(--bg) !important;
+    background-image:
+        radial-gradient(circle, #b9cff580 1px, transparent 1.5px),
+        radial-gradient(circle, #dce5f550 0.5px, transparent 1px),
+        radial-gradient(circle, #b9cff540 0.8px, transparent 1.5px) !important;
+    background-size:
+        137px 173px,
+        89px 113px,
+        211px 157px;
+    background-position:
+        0 0,
+        23px 47px,
+        67px 19px;
+    background-attachment: fixed;
+    color: var(--text) !important;
+    font-family: 'Playfair Display', Georgia, serif !important;
+}
+
+
+/* MAIN DEN CONTAINER */
+
+.container.main {
+    background: var(--panel) !important;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 0 30px #00000040;
+}
+
+.col-md-9 {
+    background: transparent !important;
+}
+
+
+/* TOP ACCOUNT BAR */
+
+.topbar {
+    background: var(--header) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--border);
+    border-radius: 0 0 8px 8px;
+}
+
+
+/* NAVIGATION BAR */
+
+.navbar {
+    background: var(--header) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 8px;
+}
+
+.navbar-default .navbar-nav > li > a {
+    color: var(--accent) !important;
+    transition: background-color 0.25s ease;
+}
+
+.navbar-default .navbar-nav > li > a:hover {
+    background: var(--panel) !important;
+    color: white !important;
+}
+
+
+/* BREADCRUMB NAVIGATION */
+
+.breadcrumb {
+    background: var(--header) !important;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text) !important;
+}
+
+.breadcrumb > .active {
+    color: var(--text) !important;
+}
+
+
+/* HEADINGS */
+
+h1, h2, h3, h4 {
+    font-family: 'Playfair Display', Georgia, serif !important;
+    color: var(--accent) !important;
+    font-weight: 500;
+}
+
+h1 {
+    font-size: 36px;
+    text-align: center;
+    letter-spacing: 3px;
+}
+
+h2 {
+    font-size: 25px;
+    letter-spacing: 1px;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+
+/* SIDEBAR */
+
+.sidebar {
+    background: transparent !important;
+}
+
+.sidebar .panel,
+.panel {
+    background: var(--header) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px #00000020;
+}
+
+.panel-heading {
+    background: var(--bg) !important;
+    color: var(--accent) !important;
+    border-color: var(--border) !important;
+}
+
+.panel-body {
+    color: var(--text) !important;
+}
+
+
+/* TABLES */
+
+.table {
+    background: var(--panel) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 8px;
+}
+
+.table .top,
+.table .bottom,
+.table th {
+    background: var(--header) !important;
+    color: var(--accent) !important;
+    border-color: var(--border) !important;
+}
+
+.table .left {
+    background: var(--header) !important;
+    color: var(--text) !important;
+}
+
+.table .right {
+    background: var(--panel) !important;
+    color: var(--text) !important;
+}
+
+.table td {
+    border-color: var(--border) !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+    background: #202c42 !important;
+}
+
+.table-hover > tbody > tr:hover {
+    background: #30405c !important;
+}
+
+
+/* CAVES AND MOUNDS */
+
+.cave-grid,
+.mound-grid {
+    background: var(--header) !important;
+    color: var(--accent) !important;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    transition: border-color 0.25s ease;
+}
+
+.cave-grid:hover,
+.mound-grid:hover {
+    border-color: var(--accent);
+}
+
+
+/* LINKS */
+
+a:link,
+a:visited {
+    color: var(--accent) !important;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #ffffff !important;
+    text-decoration: none;
+}
+
+
+/* BUTTONS */
+
+.btn-default,
+.btn-primary,
+input[type="submit"],
+input[type="button"] {
+    background: var(--header) !important;
+    color: var(--accent) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 6px;
+    font-family: 'Playfair Display', Georgia, serif;
+    transition: background-color 0.25s ease;
+}
+
+.btn-default:hover,
+.btn-primary:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover {
+    background: var(--accent) !important;
+    color: var(--bg) !important;
+}
+
+
+/* INPUT FIELDS */
+
+input[type="text"],
+input[type="number"],
+textarea,
+select,
+.form-control {
+    background: var(--bg) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 5px;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #91a3c2;
+}
+
+
+/* DROPDOWN MENUS */
+
+.dropdown-menu {
+    background: var(--header) !important;
+    border: 1px solid var(--border);
+}
+
+.dropdown-menu > li > a {
+    color: var(--text) !important;
+}
+
+.dropdown-menu > li > a:hover {
+    background: var(--panel) !important;
+}
+
+
+/* PROGRESS BARS */
+
+.progress {
+    background: var(--bg) !important;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+}
+
+.progress-bar {
+    background: linear-gradient(
+        90deg,
+        #6c87b5,
+        var(--accent)
+    ) !important;
+    color: var(--bg) !important;
+}
+
+
+/* CHAT */
+
+#chatMessageList {
+    background: var(--header) !important;
+    color: var(--text) !important;
+}
+
+.s-chat-message {
+    background: var(--panel) !important;
+    color: var(--text) !important;
+    border-color: var(--border) !important;
+}
+
+.s-chat-message:nth-child(even) {
+    background: var(--header) !important;
+}
+
+
+/* ALERTS AND WELLS */
+
+.alert,
+.well {
+    background: var(--header) !important;
+    color: var(--text) !important;
+    border-color: var(--border) !important;
+    border-radius: 6px;
+}
+
+
+/* DIVIDERS */
+
+hr {
+    border-color: var(--border) !important;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background: var(--header) !important;
+    color: var(--text) !important;
+}
+
+
+/* TEXT SELECTION */
+
+::selection {
+    background: var(--accent);
+    color: var(--bg);
+}
+
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #536b91;
+    border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent);
+}
+
+/* END OF THEME */
