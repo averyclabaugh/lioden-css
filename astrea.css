@@ -486,20 +486,21 @@ select:focus {
    ========================================== */
 
 .progress {
-    background: var(--bg) !important;
-    border: 1px solid var(--border);
-    border-radius: 5px;
-    box-shadow: none !important;
+    background: #101728 !important;
+    border: 1px solid #3b4c68 !important;
+    height: 17px;
 }
 
 .progress-bar {
     background: linear-gradient(
-        90deg,
-        #6c87b5,
-        var(--accent)
+        90deg, #455a80, #718bb5
     ) !important;
-    color: var(--bg) !important;
-    text-shadow: none !important;
+}
+
+.progress div {
+    color: #ffffff !important;
+    text-shadow: 0 1px 3px #000000 !important;
+    font-size: 11px !important;
 }
 
 
@@ -575,32 +576,35 @@ button#label_currentChannel,
 /* Chat messages */
 
 .s-chat-message {
-    position: relative;
-    background: var(--panel) !important;
-    color: var(--text) !important;
-    border-bottom: 1px solid var(--border) !important;
-    padding: 8px 8px 24px !important;
-    font-family: 'Segoe UI', Arial, sans-serif !important;
+    height: auto !important;
+    min-height: 60px !important;
+    padding: 9px 8px 25px !important;
+    font-family: Arial, sans-serif !important;
     font-size: 12px !important;
-    font-weight: 400 !important;
     line-height: 1.5 !important;
-    text-shadow: none !important;
 }
 
-.s-chat-message:nth-child(even) {
-    background: var(--header) !important;
+.s-chat-message_timestamp {
+    position: static !important;
+    display: block !important;
+    margin-top: 5px !important;
+    color: #91a3c2 !important;
+    font-size: 10px !important;
 }
 
-.s-chat-message:hover {
-    background: var(--hover) !important;
+#label_currentChannel,
+#label_currentChannel.btn,
+.s-chat-sidebar button {
+    background: #192439 !important;
+    background-image: none !important;
+    color: #b9cff5 !important;
+    border-color: #3b4c68 !important;
 }
 
-.s-chat-message a {
-    color: var(--accent) !important;
-    font-weight: 600;
-    text-shadow: none !important;
+html.nolayout body {
+    background-image: none !important;
+    background-color: #101728 !important;
 }
-
 
 /* Chat timestamps */
 
@@ -779,6 +783,29 @@ footer {
     background: var(--accent);
 }
 
+/* ==========================================
+STARRY CAVES AND MOUNDS 
+========================================== */
+
+div.cave-grid > img,
+div.mound-grid > img {
+    content: var(--stars) !important;
+    background-color: #101728 !important;
+    object-fit: cover !important;
+}
+
+.cave-grid,
+.mound-grid {
+    background: #192439 !important;
+    border: 1px solid #3b4c68 !important;
+    box-shadow: 0 3px 10px #00000030;
+}
+
+.cave-grid:hover,
+.mound-grid:hover {
+    border-color: #b9cff5 !important;
+    box-shadow: 0 0 15px #b9cff535;
+}
 
 /* ==========================================
    END OF ASTRAEA THEME
