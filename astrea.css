@@ -1,7 +1,6 @@
 
-
 /* ==========================================
-   ASTRAEA — MIDNIGHT CELESTIAL THEME
+   ASTRAEA — CELESTIAL THEME V6
    ========================================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap');
@@ -20,8 +19,7 @@
     --border: #3b4c68;
     --hover: #30405c;
     --muted: #91a3c2;
-
-    --stars: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='390' viewBox='0 0 480 390'%3E%3Cg fill='%23dce5f5'%3E%3Ccircle cx='17' cy='29' r='1.2' opacity='.8'/%3E%3Ccircle cx='93' cy='12' r='.7' opacity='.5'/%3E%3Ccircle cx='144' cy='83' r='1.4' opacity='.9'/%3E%3Ccircle cx='201' cy='41' r='.8' opacity='.6'/%3E%3Ccircle cx='283' cy='19' r='1' opacity='.7'/%3E%3Ccircle cx='367' cy='63' r='1.5' opacity='.8'/%3E%3Ccircle cx='451' cy='28' r='.7'/%3E%3Ccircle cx='48' cy='121' r='1'/%3E%3Ccircle cx='112' cy='159' r='.6' opacity='.5'/%3E%3Ccircle cx='237' cy='127' r='1.2'/%3E%3Ccircle cx='308' cy='102' r='.7'/%3E%3Ccircle cx='421' cy='147' r='1.3' opacity='.8'/%3E%3Ccircle cx='13' cy='218' r='.8'/%3E%3Ccircle cx='76' cy='247' r='1.4' opacity='.8'/%3E%3Ccircle cx='182' cy='208' r='.9'/%3E%3Ccircle cx='269' cy='239' r='.6'/%3E%3Ccircle cx='352' cy='192' r='1.1'/%3E%3Ccircle cx='465' cy='261' r='.9'/%3E%3Ccircle cx='37' cy='347' r='1.2'/%3E%3Ccircle cx='126' cy='311' r='.8'/%3E%3Ccircle cx='219' cy='366' r='1.3'/%3E%3Ccircle cx='315' cy='328' r='.7'/%3E%3Ccircle cx='404' cy='372' r='1.1'/%3E%3Ccircle cx='458' cy='319' r='.6'/%3E%3C/g%3E%3Cg fill='%23b9cff5'%3E%3Cpath d='M64 55 Q65 62 71 64 Q65 66 64 73 Q63 66 57 64 Q63 62 64 55Z'/%3E%3Cpath d='M330 143 Q331 153 339 155 Q331 157 330 167 Q329 157 321 155 Q329 153 330 143Z'/%3E%3Cpath d='M154 264 Q155 271 161 273 Q155 275 154 282 Q153 275 147 273 Q153 271 154 264Z'/%3E%3Cpath d='M390 284 Q391 291 397 293 Q391 295 390 302 Q389 295 383 293 Q389 291 390 284Z'/%3E%3C/g%3E%3C/svg%3E");
+    --stars: url("stars.png");
 }
 
 
@@ -32,9 +30,9 @@
 body {
     background-color: var(--bg) !important;
     background-image: var(--stars) !important;
-    background-size: 480px 390px !important;
-    background-repeat: repeat !important;
-    background-position: center !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
     background-attachment: fixed !important;
 
     color: var(--text) !important;
@@ -44,7 +42,7 @@ body {
 
 
 /* ==========================================
-   MAIN CONTAINER
+   MAIN DEN CONTAINER
    ========================================== */
 
 .container.main {
@@ -109,7 +107,7 @@ img[src*="liodenlogo"] {
 .navbar-default .navbar-nav > li > a {
     color: var(--accent) !important;
     text-shadow: none !important;
-    transition: background-color .2s ease;
+    transition: background-color .25s ease;
 }
 
 .navbar-default .navbar-nav > li > a:hover,
@@ -160,16 +158,16 @@ h1 {
     font-size: 36px;
     text-align: center;
     letter-spacing: 3px;
-    text-shadow: 0 0 12px #b9cff540 !important;
+    text-shadow: 0 0 15px #b9cff540 !important;
 }
 
-h1::before {
-    content: "✧ ";
+.container.main h1::before {
+    content: "✧ " !important;
     color: var(--accent);
 }
 
-h1::after {
-    content: " ✧";
+.container.main h1::after {
+    content: " ✧" !important;
     color: var(--accent);
 }
 
@@ -272,74 +270,87 @@ a:hover {
 
 
 /* ==========================================
-   DYNASTY AND FEATURE BOXES
+   STARRY TABLE HEADERS
    ========================================== */
 
-.feature,
-.feature:hover,
-div.left,
-div.right,
-div.center,
-.dynasty,
-.achievement,
-.showcase {
+.table .top,
+.table .bottom {
     background-color: var(--header) !important;
-    color: var(--accent) !important;
-    border-color: var(--border) !important;
-    border-radius: 6px;
-}
-
-/* Target the individual feature links */
-
-a[href*="dynasty"],
-a[href*="achievements"],
-a[href*="showcase"],
-a[href*="beetlebook"],
-a[href*="beetle-book"] {
-    background-color: var(--header) !important;
-    color: var(--accent) !important;
-    border-color: var(--border) !important;
-}
-
-/* Target containers holding feature links */
-
-div.left:has(a[href*="dynasty"]),
-div.left:has(a[href*="achievements"]),
-div.left:has(a[href*="showcase"]),
-div.left:has(a[href*="beetle"]) {
-    background: var(--header) !important;
-    border: 1px solid var(--border) !important;
+    background-image:
+        linear-gradient(#192439b0, #192439b0),
+        var(--stars) !important;
+    background-size: cover !important;
+    background-position: center !important;
 }
 
 
 /* ==========================================
-   STARRY FEATURE BANNERS
+   DYNASTY BOXES
    ========================================== */
 
-/* Replace original banner artwork with stars */
+.dynastycollection .dynastylist .left,
+.dynastycollection .dynastylist .right,
+.dynastycollection .dynastylist a > div {
+    background: var(--header) !important;
+    color: var(--accent) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 8px !important;
+    padding: 6px 8px !important;
+    box-shadow: 0 3px 10px #00000025;
+    transition:
+        background-color .25s ease,
+        border-color .25s ease,
+        box-shadow .25s ease;
+}
 
-a[href*="dynasty"] img,
-a[href*="achievements"] img,
-a[href*="showcase"] img,
-a[href*="beetlebook"] img,
-a[href*="beetle-book"] img,
-div.left img[src*="dynasty"],
-div.left img[src*="achievement"],
-div.left img[src*="showcase"],
-div.left img[src*="beetle"] {
+.dynastycollection .dynastylist a > div:hover {
+    background: var(--hover) !important;
+    border-color: var(--accent) !important;
+    box-shadow: 0 0 15px #b9cff540;
+}
+
+
+/* ==========================================
+   STARRY DYNASTY BANNERS
+   ========================================== */
+
+.dynastycollection .dynastylist img {
     content: var(--stars) !important;
-    background-color: var(--bg) !important;
+    width: 100% !important;
+    height: 56px !important;
     object-fit: cover !important;
     object-position: center !important;
-    border-radius: 4px;
+    border-radius: 5px;
     border: 1px solid var(--border);
 }
 
-/* Feature hover effects */
+.dynastycollection .dynastylist:nth-child(2) img {
+    object-position: 25% 35% !important;
+}
 
-div.left:hover,
-.feature:hover {
-    border-color: var(--accent) !important;
+.dynastycollection .dynastylist:nth-child(3) img {
+    object-position: 75% 65% !important;
+}
+
+.dynastycollection .dynastylist:nth-child(4) img {
+    object-position: 10% 80% !important;
+}
+
+.dynastycollection .dynastylist:nth-child(5) img {
+    object-position: 90% 20% !important;
+}
+
+
+/* ==========================================
+   ADDITIONAL GREEN BOXES
+   ========================================== */
+
+div .left,
+div .right,
+div .center {
+    background-color: var(--header) !important;
+    color: var(--accent) !important;
+    border-color: var(--border) !important;
 }
 
 
@@ -349,30 +360,46 @@ div.left:hover,
 
 .cave-grid,
 .mound-grid {
-    background-color: var(--header) !important;
-    background-image: var(--stars) !important;
-    background-size: 240px 195px !important;
+    background: var(--header) !important;
     color: var(--accent) !important;
     border: 1px solid var(--border) !important;
     border-radius: 8px;
-    transition: border-color .2s ease,
-                box-shadow .2s ease;
-}
-
-/* Replace cave and mound banner images */
-
-.cave-grid img[src*="cave"],
-.mound-grid img[src*="mound"] {
-    content: var(--stars) !important;
-    background-color: var(--bg) !important;
-    object-fit: cover !important;
-    border-radius: 4px;
+    box-shadow: 0 3px 10px #00000030;
+    transition:
+        border-color .25s ease,
+        box-shadow .25s ease;
 }
 
 .cave-grid:hover,
 .mound-grid:hover {
     border-color: var(--accent) !important;
-    box-shadow: 0 0 12px #b9cff530;
+    box-shadow: 0 0 15px #b9cff535;
+}
+
+
+/* ==========================================
+   STARRY CAVE AND MOUND IMAGES
+   ========================================== */
+
+div.cave-grid > img,
+div.mound-grid > img,
+.cave-grid img,
+.mound-grid img {
+    content: var(--stars) !important;
+    background-color: var(--bg) !important;
+    object-fit: cover !important;
+    object-position: center !important;
+}
+
+
+/* Different starfield crops */
+
+.cave-grid:nth-child(2n) img {
+    object-position: 20% 30% !important;
+}
+
+.cave-grid:nth-child(3n) img {
+    object-position: 80% 70% !important;
 }
 
 
@@ -399,8 +426,9 @@ input[type="button"] {
     text-shadow: none !important;
     box-shadow: none !important;
     font-family: 'Playfair Display', Georgia, serif;
-    transition: background-color .2s ease,
-                border-color .2s ease;
+    transition:
+        background-color .2s ease,
+        border-color .2s ease;
 }
 
 .btn:hover,
@@ -420,10 +448,14 @@ input[type="button"]:hover {
    ========================================== */
 
 a[href*="breedingrequests"],
+a[href*="breeding_requests"],
 a[href*="userlog"],
+a[href*="user_log"],
 a[href*="attackhistory"],
+a[href*="attack_history"],
 a[href*="accountsettings"],
-a[href*="account-settings"] {
+a[href*="account-settings"],
+a[href*="account_settings"] {
     background: var(--header) !important;
     color: var(--accent) !important;
     border-color: var(--border) !important;
@@ -463,6 +495,23 @@ select:focus {
 
 
 /* ==========================================
+   COMMENT BOX
+   ========================================== */
+
+#commentBox,
+#commentbox,
+#commentList,
+#commentlist,
+.comment-box,
+.commentBox {
+    background: var(--header) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 8px;
+}
+
+
+/* ==========================================
    DROPDOWN MENUS
    ========================================== */
 
@@ -486,18 +535,26 @@ select:focus {
    ========================================== */
 
 .progress {
-    background: #101728 !important;
-    border: 1px solid #3b4c68 !important;
+    background: var(--bg) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 5px;
+    box-shadow: none !important;
     height: 17px;
 }
 
 .progress-bar {
     background: linear-gradient(
-        90deg, #455a80, #718bb5
+        90deg,
+        #455a80,
+        #718bb5
     ) !important;
+    color: #ffffff !important;
+    text-shadow: 0 1px 3px #000000 !important;
 }
 
-.progress div {
+.progress,
+.progress div,
+.progress span {
     color: #ffffff !important;
     text-shadow: 0 1px 3px #000000 !important;
     font-size: 11px !important;
@@ -508,11 +565,14 @@ select:focus {
    CHAT BOX
    ========================================== */
 
-/* Prevent stars inside embedded chat */
+/* Remove stars from embedded chat */
 
-html.nolayout body {
+html.nolayout body,
+html body.nolayout {
     background: var(--bg) !important;
+    background-image: none !important;
 }
+
 
 /* Chat containers */
 
@@ -521,6 +581,7 @@ html.nolayout body {
 #chatMessageContainer,
 #chatMessageList {
     background-color: var(--bg) !important;
+    background-image: none !important;
     color: var(--text) !important;
     text-shadow: none !important;
 }
@@ -536,9 +597,12 @@ html.nolayout body {
 
 button#label_currentChannel,
 #label_currentChannel,
+#label_currentChannel.btn,
 #chatChannel,
-#chatChannelSelector {
+#chatChannelSelector,
+.s-chat-sidebar button {
     background: var(--header) !important;
+    background-image: none !important;
     color: var(--accent) !important;
     border: 1px solid var(--border) !important;
     border-radius: 6px;
@@ -576,49 +640,48 @@ button#label_currentChannel,
 /* Chat messages */
 
 .s-chat-message {
+    position: relative;
     height: auto !important;
     min-height: 60px !important;
+    box-sizing: border-box !important;
+    background: var(--panel) !important;
+    color: var(--text) !important;
+    border-bottom: 1px solid var(--border) !important;
     padding: 9px 8px 25px !important;
-    font-family: Arial, sans-serif !important;
+    font-family: 'Segoe UI', Arial, sans-serif !important;
     font-size: 12px !important;
+    font-weight: 400 !important;
     line-height: 1.5 !important;
+    text-shadow: none !important;
 }
 
-.s-chat-message_timestamp {
-    position: static !important;
-    display: block !important;
-    margin-top: 5px !important;
-    color: #91a3c2 !important;
-    font-size: 10px !important;
+.s-chat-message:nth-child(even) {
+    background: var(--header) !important;
 }
 
-#label_currentChannel,
-#label_currentChannel.btn,
-.s-chat-sidebar button {
-    background: #192439 !important;
-    background-image: none !important;
-    color: #b9cff5 !important;
-    border-color: #3b4c68 !important;
+.s-chat-message:hover {
+    background: var(--hover) !important;
 }
 
-html.nolayout body {
-    background-image: none !important;
-    background-color: #101728 !important;
+.s-chat-message a {
+    color: var(--accent) !important;
+    font-weight: 600;
+    text-shadow: none !important;
 }
+
 
 /* Chat timestamps */
 
 .s-chat-message_timestamp,
 .s-chat-message-timestamp {
-    position: absolute !important;
-    bottom: 5px !important;
-    left: 8px !important;
-    top: auto !important;
+    position: static !important;
+    display: block !important;
+    margin-top: 5px !important;
     color: var(--muted) !important;
     font-family: 'Segoe UI', Arial, sans-serif !important;
     font-size: 10px !important;
     font-weight: 400 !important;
-    line-height: 12px !important;
+    line-height: 1.3 !important;
     text-shadow: none !important;
 }
 
@@ -661,7 +724,7 @@ html.nolayout body {
 }
 
 
-/* Chat buttons and icons */
+/* Chat buttons */
 
 #chat .btn,
 #chatSendMessage {
@@ -670,6 +733,14 @@ html.nolayout body {
     border: 1px solid var(--border) !important;
     border-radius: 6px;
 }
+
+#chat .btn:hover,
+#chatSendMessage:hover {
+    background: var(--hover) !important;
+}
+
+
+/* Chat icons */
 
 #fra_chatContainer .fa,
 #fra_chatContainer .glyphicon,
@@ -783,29 +854,6 @@ footer {
     background: var(--accent);
 }
 
-/* ==========================================
-STARRY CAVES AND MOUNDS 
-========================================== */
-
-div.cave-grid > img,
-div.mound-grid > img {
-    content: var(--stars) !important;
-    background-color: #101728 !important;
-    object-fit: cover !important;
-}
-
-.cave-grid,
-.mound-grid {
-    background: #192439 !important;
-    border: 1px solid #3b4c68 !important;
-    box-shadow: 0 3px 10px #00000030;
-}
-
-.cave-grid:hover,
-.mound-grid:hover {
-    border-color: #b9cff5 !important;
-    box-shadow: 0 0 15px #b9cff535;
-}
 
 /* ==========================================
    END OF ASTRAEA THEME
