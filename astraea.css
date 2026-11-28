@@ -978,6 +978,82 @@ footer {
     background: var(--accent);
 }
 
+/* MATCH TOP THREE CAVE BANNERS */
+
+.cave-grid:nth-of-type(-n+3) img {
+    height: 65px !important;
+    min-height: 65px !important;
+    max-height: 65px !important;
+}
+
+a[href*="overview"] .cave-grid img,
+.cave-grid a[href*="overview"] img,
+a[href*="overview"]:has(.cave-grid) img {
+    height: 65px !important;
+    max-height: 65px !important;
+}
+
+/* ACCOUNT AND BREEDING BUTTONS */
+
+.container.main div.left:not(:has(.cave-grid, .mound-grid)),
+.container.main div.right:not(:has(.cave-grid, .mound-grid)) {
+    background-color: #192439 !important;
+    color: #b9cff5 !important;
+}
+
+a[href*="account.php"],
+a[href*="settings.php"] {
+    background-color: transparent !important;
+}
+
+/* SEAMLESS CHAT BACKGROUND */
+
+html.nolayout body,
+html body.nolayout,
+#chat,
+#fra_chatContainer,
+#chatMessageContainer {
+    background: #26334b !important;
+    background-image: none !important;
+}
+
+#chatMessageList {
+    background-color: #26334b !important;
+    border: 1px solid #3b4c68 !important;
+    border-radius: 6px !important;
+}
+
+/* CHAT BUTTONS */
+
+#chatSendMessage,
+#chat input[type="submit"],
+#chat button.btn,
+#fra_chatContainer input[type="submit"],
+#fra_chatContainer .btn-default,
+#chatHide,
+#btnHideChat {
+    background: #192439 !important;
+    color: #b9cff5 !important;
+    border: 1px solid #3b4c68 !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+}
+
+/* SILVER BLUE CHAT ICONS */
+
+#fra_chatContainer .fa,
+#fra_chatContainer .glyphicon,
+.s-chat-sidebar .fa,
+.s-chat-sidebar .glyphicon {
+    color: #b9cff5 !important;
+    opacity: 0.85 !important;
+}
+
+#fra_chatContainer .fa:hover,
+#fra_chatContainer .glyphicon:hover {
+    color: #ffffff !important;
+    opacity: 1 !important;
+}
 
 /* ==========================================
    END OF ASTRAEA CELESTIAL THEME V7
