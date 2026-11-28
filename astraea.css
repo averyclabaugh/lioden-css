@@ -368,5 +368,3 @@ a[href*="facebook.com/liodengame"] img, a[href*="twitter.com/liodengame"] img, a
 a[href*="facebook.com/liodengame"]:hover img, a[href*="twitter.com/liodengame"]:hover img, a[href*="instagram.com/liodenofficial"]:hover img {
   filter: grayscale(100%) sepia(100%) hue-rotate(180deg) saturate(140%) brightness(1.25) !important;
 }
-body {
-  background-color: red !important;
