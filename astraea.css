@@ -122,3 +122,46 @@ hr {border:0 !important; height:1px; background:linear-gradient(90deg,transparen
 ::-webkit-scrollbar {width:8px;height:8px;}
 ::-webkit-scrollbar-track {background:#26334b;}
 ::-webkit-scrollbar-thumb {background:#536b91;border-radius:8px;}
+
+/* ==========================================
+   FINAL BUTTON COLOR FIX
+   ========================================== */
+
+html body .btn,
+html body .btn-default,
+html body .btn-primary,
+html body .button,
+html body input[type="submit"],
+html body input[type="button"],
+html body button[type="submit"],
+html body input[value="Save"],
+html body input[value="Post"],
+html body input[value="Roar!"],
+html body a[href*="bugbox"],
+html body a[href*="bug_box"],
+html body button[title="Hide"],
+html body button[title="Show"],
+html body #chatHide,
+html body #btnHideChat,
+html body #chatSendMessage {
+    background: #192439 !important;
+    background-image: none !important;
+    color: #b9cff5 !important;
+    border: 1px solid #3b4c68 !important;
+    border-radius: 5px !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+}
+
+/* Button hover effects */
+
+html body .btn:hover,
+html body .button:hover,
+html body input[type="submit"]:hover,
+html body input[type="button"]:hover,
+html body button[type="submit"]:hover {
+    background: #30405c !important;
+    color: #dce5f5 !important;
+    border-color: #b9cff5 !important;
+    box-shadow: 0 0 8px #b9cff530 !important;
+}
