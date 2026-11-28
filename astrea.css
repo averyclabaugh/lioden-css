@@ -396,4 +396,132 @@ hr {
     color: #101728 !important;
 }
 
+/* LIODEN LOGO */
+
+.navbar-brand img {
+    filter: grayscale(100%) brightness(1.4)
+        sepia(100%) hue-rotate(180deg)
+        saturate(65%);
+}
+
+
+/* ===================================
+   IMPROVED CHAT BOX
+   =================================== */
+
+/* CHAT CONTAINER */
+
+#chatMessageList {
+    background: #192439 !important;
+    border: 1px solid #3b4c68 !important;
+    border-radius: 8px;
+    color: #dce5f5 !important;
+}
+
+/* CHAT MESSAGES */
+
+.s-chat-message {
+    background: #26334b !important;
+    color: #dce5f5 !important;
+    border-bottom: 1px solid #3b4c68 !important;
+    padding: 8px !important;
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+    font-weight: 400 !important;
+}
+
+.s-chat-message:nth-child(even) {
+    background: #192439 !important;
+}
+
+.s-chat-message:hover {
+    background: #30405c !important;
+}
+
+/* USERNAMES */
+
+.s-chat-message a {
+    color: #b9cff5 !important;
+    font-weight: 600;
+}
+
+/* TIMESTAMPS */
+
+.s-chat-message_timestamp,
+.s-chat-message-timestamp,
+.s-chat-message small,
+.s-chat-message .text-muted {
+    color: #91a3c2 !important;
+    font-size: 11px !important;
+    font-weight: 400 !important;
+}
+
+/* PINNED ANNOUNCEMENTS */
+
+.s-chat-message__pinned,
+.s-chat-message.pinned,
+#chatPinnedMessage {
+    background: #344763 !important;
+    color: #dce5f5 !important;
+    border-color: #536b91 !important;
+    padding: 8px;
+}
+
+/* CHANNEL SELECTOR */
+
+#chatChannel,
+#chatChannelSelector,
+#chat select,
+.sidebar select {
+    background: #192439 !important;
+    color: #b9cff5 !important;
+    border: 1px solid #3b4c68 !important;
+    border-radius: 6px;
+}
+
+/* CHAT INPUT */
+
+#chatMessage,
+#chatMessageInput,
+#chat textarea,
+#chat input[type="text"] {
+    background: #101728 !important;
+    color: #dce5f5 !important;
+    border: 1px solid #3b4c68 !important;
+    border-radius: 6px;
+}
+
+/* CHAT BUTTONS */
+
+#chat .btn,
+#chatSendMessage {
+    background: #344763 !important;
+    color: #dce5f5 !important;
+    border: 1px solid #536b91 !important;
+    border-radius: 6px;
+}
+
+/* CHAT ICONS */
+
+#chat .fa,
+#chat .glyphicon {
+    color: #b9cff5 !important;
+}
+
+/* CHAT SCROLLBAR */
+
+#chatMessageList::-webkit-scrollbar {
+    width: 5px;
+}
+
+#chatMessageList::-webkit-scrollbar-track {
+    background: #192439;
+}
+
+#chatMessageList::-webkit-scrollbar-thumb {
+    background: #536b91;
+    border-radius: 10px;
+}
+
+
 /* END OF THEME */
