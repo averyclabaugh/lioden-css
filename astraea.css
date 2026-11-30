@@ -368,3 +368,28 @@ a[href*="facebook.com/liodengame"] img, a[href*="twitter.com/liodengame"] img, a
 a[href*="facebook.com/liodengame"]:hover img, a[href*="twitter.com/liodengame"]:hover img, a[href*="instagram.com/liodenofficial"]:hover img {
   filter: grayscale(100%) sepia(100%) hue-rotate(180deg) saturate(140%) brightness(1.25) !important;
 }
+/* Block section */
+#player td.right_odd {
+    background: var(--header) !important;
+    color: var(--text) !important;
+}
+
+/* Bookmark, Attack and Block buttons */
+input[name="bookmark"],
+input[name="attack"],
+input[value="Block"] {
+    background: var(--header) !important;
+    color: var(--accent) !important;
+    border: 1px solid var(--border) !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+
+/* Button hover effects */
+input[name="bookmark"]:hover,
+input[name="attack"]:hover,
+input[value="Block"]:hover {
+    background: var(--hover) !important;
+    color: var(--text) !important;
+    border-color: var(--accent) !important;
+}
